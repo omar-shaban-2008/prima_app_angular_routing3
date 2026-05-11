@@ -1,0 +1,30 @@
+<main>
+  <header class="app-header">
+    <div class="hero-panel">
+      <div>
+        <div class="hero-top-row">
+          <span class="hero-badge">PokeType Explorer</span>
+          <button class="toggle-button" (click)="toggleDarkMode()">
+            {{ darkMode() ? 'Tema chiaro' : 'Tema scuro' }}
+          </button>
+        </div>
+        <h1>{{ title() }}</h1>
+        <p>Scopri i tipi di Pokemon, esplora le categorie più popolari e visualizza i dettagli di ogni creatura con stile e semplicità.</p>
+      </div>
+      <div class="hero-aside">
+        <div class="hero-card">
+          <span class="hero-card-title">Come funziona</span>
+          <ol>
+            <li>Seleziona una categoria di tipo.</li>
+            <li>Visualizza la lista dei Pokémon del tipo.</li>
+            <li>Apri il dettaglio per conoscere peso, altezza e altri dati.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="app-shell">
+    <router-outlet></router-outlet>
+  </section>
+</main>
